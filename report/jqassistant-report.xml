@@ -1,0 +1,738 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jqassistant-report xmlns="http://schema.jqassistant.org/report/v2.10">
+  <context>
+    <build>
+      <name>jQAssistant Context Mapper Plugin</name>
+      <timestamp>2026-12-11T09:29:28.655Z</timestamp>
+      <properties></properties>
+    </build>
+  </context>
+  <group id="jqassistant-plugin:Default" date="2026-12-11T09:29:59">
+    <group id="jqassistant-plugin-maven:Default" date="2026-12-11T09:29:59">
+      <constraint id="jqassistant-plugin-maven:GroupId">
+        <description>The groupId for jQAssistant plugin Maven projects must follow the pattern 'org.jqassistant.plugin.&lt;project&gt;'.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>98</duration>
+      </constraint>
+      <concept id="jqassistant-plugin-maven:ParentProject" abstract="false">
+        <description>Labels all Maven projects which declare "org.jqassistant.plugin:parent" as parent module with "Parent".</description>
+        <result>
+          <columns count="1" primary="parent">
+            <column>parent</column>
+          </columns>
+          <rows count="1">
+            <row key="1214b65986881193db5bb8b07e56118677c0b988c84e9826e570032d45ce31d9">
+              <column name="parent">
+                <element language="Generic">Named</element>
+                <source path="" fileName="/"></source>
+                <value>jQAssistant Context Mapper Plugin</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>1</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>127</duration>
+      </concept>
+      <constraint id="jqassistant-plugin-maven:MavenModulesMustUseParentGroupId">
+        <description>All Maven projects must define the same groupId as the parent of the plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>75</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineDeveloper">
+        <description>At least one developer must be specified in the "developers" section of the parent pom.xml of a plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>80</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineScmSection">
+        <description>A SCM section having both connection and developerConnection set to "scm:git:https://github.com/jqassistant-plugin/_repository-name_" must be specified in the parent pom.xml of a plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>104</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineUrl">
+        <description>The project URL must be defined in the parent pom.xml of a plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>187</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <duration>876</duration>
+    </group>
+    <group id="jqassistant-plugin-test:Default" date="2026-12-11T09:30:00">
+      <concept id="junit3:TestClass" abstract="false">
+        <description>Labels all non-abstract classes extending from junit.framework.TestCase "Test" and "Junit3".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>105</duration>
+      </concept>
+      <concept id="junit3:TestMethod" abstract="false">
+        <description>Labels all test methods declared by a test class with "Test" and "Junit3".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>54</duration>
+        <required-concept id="junit3:TestClass">
+          <status level="2">success</status>
+        </required-concept>
+      </concept>
+      <concept id="junit4:TestMethod" abstract="false">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.Test") and labels them with "Test" and
+            "Junit4".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>52</duration>
+      </concept>
+      <concept id="junit5:TestMethod" abstract="false">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.Test") and
+labels them with "Test" and "Junit5".</description>
+        <result>
+          <columns count="1" primary="Test">
+            <column>Test</column>
+          </columns>
+          <rows count="7">
+            <row key="4b0ce45eda8f2259faeb7061125def51b3a746dc33d57952bdb939a41c77a9a0">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java" startLine="49" endLine="64">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void testInsuranceExample1()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="d18152dc2b4ebed4202138c233ed2596e90878ab95dc913d773cb7eac1788748">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/FullPropertyMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/FullPropertyMapIT.java" startLine="24" endLine="29">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void testFullPropertyExample()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="96c8535732ebfac8b40817291c2a1e726f7bba5fec86ce026f0edc92be6bb538">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java" fileName="/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java" startLine="38" endLine="73">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void testContextMapperNodes()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="7c3bb458aa7c50b822b9843d3ad0b9a1b5b6251d488337121be6ac03d9ab7f10">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java" fileName="/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java" startLine="77" endLine="104">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void testJMoleculesNodes()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="cff84a5abfcdfa800a2271266245322ef076ebb11e9a4ad38bfaf7180650fa0d">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/UndefinedBoundedContextMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/UndefinedBoundedContextMapIT.java" startLine="34" endLine="45">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void testUndefinedBoundedContext()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="f2dd01c5596c9f0dfbf942a8792a149457e8336df56f320db5125370e6391545">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/report/ContextMapperReportPluginIT.java" fileName="/org/jqassistant/plugin/contextmapper/report/ContextMapperReportPluginIT.java" startLine="21" endLine="35">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void scan()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="8cbbe473b795f32b20560c0a15019a30b64bb365aedf9bfb7a44650536f0f935">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java" startLine="68" endLine="83">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void testInsuranceExample2()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>7</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>103</duration>
+      </concept>
+      <concept id="junit5:RepeatedTestMethod" abstract="false">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.RepeatedTest") and
+labels them with "Test", "Repeated", and "Junit5".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>47</duration>
+      </concept>
+      <concept id="junit5:ParameterizedTestMethod" abstract="false">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.ParameterizedTest") and
+labels them with "Test", "Parameterized", and "Junit5".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>50</duration>
+      </concept>
+      <concept id="junit5:TestTemplateMethod" abstract="false">
+        <description>Labels all methods annotated by "@org.junit.jupiter.api.TestTemplate"
+with "Junit5", "Test" and "Template".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>83</duration>
+      </concept>
+      <concept id="java:TestMethod" abstract="false">
+        <description>Java methods labeled with `Test` are considered to represent test methods (e.g. for unit or integration tests).</description>
+        <result>
+          <columns count="3" primary="Artifact">
+            <column>Artifact</column>
+            <column>TestClass</column>
+            <column>TestMethods</column>
+          </columns>
+          <rows count="5">
+            <row key="852d12fed33d249bd0e7ac85c7cda6c5d748f480fe9d50a90d8db28d2e93ab6e">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-context-mapper-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java" fileName="/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.report.ContextMapGeneratorIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>2</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="aa84c14332fe2c824f359c7a7bd216dc88de67888f37abf9eb488fb0a4069bee">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-context-mapper-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/report/ContextMapperReportPluginIT.java" fileName="/org/jqassistant/plugin/contextmapper/report/ContextMapperReportPluginIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.report.ContextMapperReportPluginIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>1</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="c003d0a68ccacbda2aab3e19ab74639874ef26ad926361d3707b91f15f44503d">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-context-mapper-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/FullPropertyMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/FullPropertyMapIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.scanner.FullPropertyMapIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>1</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="0ed607b41dd0cd2925a9a8d4c3754ba956b8eee83391a3ccc2235b144353a659">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-context-mapper-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.scanner.InsuranceContextMapIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>2</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="918eaa0a00aec684ae2b49cafd59b00514af51a37ac20467d3b087cb993c3511">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-context-mapper-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/UndefinedBoundedContextMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/UndefinedBoundedContextMapIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.scanner.UndefinedBoundedContextMapIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>1</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>5</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>158</duration>
+        <providing-concept id="junit3:TestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit4:TestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:TestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:RepeatedTestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:ParameterizedTestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:TestTemplateMethod">
+          <status level="2">success</status>
+        </providing-concept>
+      </concept>
+      <concept id="junit5:NestedTestClass" abstract="false">
+        <description>Labels all nested test classes annotated with "@org.junit.jupiter.api.Nested",
+            independently from the number of tests contained in the method, with
+            "Junit5" and "Nested".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>60</duration>
+      </concept>
+      <concept id="junit5:TestClass" abstract="false">
+        <description>Labels all classes containing test methods with "Test" and "Junit5".</description>
+        <result>
+          <columns count="2" primary="TestClass">
+            <column>TestClass</column>
+            <column>TestMethods</column>
+          </columns>
+          <rows count="5">
+            <row key="dfcb8cc86cb3ad2f034a49266a8e74f146f6c3834841147208b3d591293193cd">
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/FullPropertyMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/FullPropertyMapIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.scanner.FullPropertyMapIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>void testFullPropertyExample()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="bf5240b74a660f7ad3dd7fb49e4ec1799ccd6550c03e7d7e03c03ae70af77487">
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/UndefinedBoundedContextMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/UndefinedBoundedContextMapIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.scanner.UndefinedBoundedContextMapIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>void testUndefinedBoundedContext()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="930aa8b866f74c0be3102c96b5258033ddd0e561f2cb1d044ca0a961833bea2a">
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java" fileName="/org/jqassistant/plugin/contextmapper/scanner/InsuranceContextMapIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.scanner.InsuranceContextMapIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>void testInsuranceExample1(), void testInsuranceExample2()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="a1d8684f115eb57ccce380c93975bca3a26f859380ef1fdd7ee02377e0b7f41a">
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/report/ContextMapperReportPluginIT.java" fileName="/org/jqassistant/plugin/contextmapper/report/ContextMapperReportPluginIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.report.ContextMapperReportPluginIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>void scan()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="ec65cf841944ba6cd75ef362a51b624ca3a4026035c0756500c32db7312df43d">
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java" fileName="/org/jqassistant/plugin/contextmapper/report/ContextMapGeneratorIT.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.contextmapper.report.ContextMapGeneratorIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>void testContextMapperNodes(), void testJMoleculesNodes()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>5</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>160</duration>
+        <required-concept id="junit5:ParameterizedTestMethod">
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="junit5:TestMethod">
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="junit5:TestTemplateMethod">
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="java:TestMethod">
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="junit5:RepeatedTestMethod">
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="junit5:NestedTestClass">
+          <status level="2">success</status>
+        </required-concept>
+      </concept>
+      <concept id="jqassistant-plugin-test:IT" abstract="false">
+        <description>Adds a label "IntegrationTest" to all non-abstract classes deriving from AbstractPluginIT or AbstractJavaPluginIT.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>85</duration>
+        <required-concept id="junit5:TestClass">
+          <status level="2">success</status>
+        </required-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-test:IntegrationTestClassSuffix">
+        <description>All integration test classes must have the name suffix "IT" for being executed using the Maven Failsafe Plugin.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>27</duration>
+        <required-concept id="jqassistant-plugin-test:IT">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <duration>1068</duration>
+    </group>
+    <group id="jqassistant-plugin-plugin:Default" date="2026-12-11T09:30:01">
+      <concept id="neo4j:Procedure" abstract="false">
+        <description>Labels all types annotated with "@org.neo4j.procedure.Procedure" with `Neo4j` and `Procedure`.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>54</duration>
+      </concept>
+      <concept id="jqassistant-plugin-plugin:PluginDescriptor" abstract="false">
+        <description>Labels jQAssistant plugin descriptor files with `jQAssistant` and `PluginDescriptor`.</description>
+        <result>
+          <columns count="2" primary="Artifact">
+            <column>Artifact</column>
+            <column>PluginDescriptor</column>
+          </columns>
+          <rows count="1">
+            <row key="40ffcd55410957c4d84132cc73876dcd6ec819cb27e5a5cbe105f51b7c5676e6">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/classes" fileName="/target/classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-context-mapper-plugin:jar:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="PluginDescriptor">
+                <element language="Generic">File</element>
+                <source path="target/classes/META-INF/jqassistant-plugin.xml" fileName="/META-INF/jqassistant-plugin.xml">
+                  <parent path="target/classes" fileName="/target/classes" group="org.jqassistant.plugin" name="jqassistant-context-mapper-plugin" type="jar" version="2.1.0-SNAPSHOT"></parent>
+                </source>
+                <value>target/classes/META-INF/jqassistant-plugin.xml</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>1</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>52</duration>
+      </concept>
+      <concept id="jqassistant-plugin-plugin:PluginRegistersProcedure" abstract="false">
+        <description>Creates a `REGISTERS` relation between all procedure class elements of the jQAssistant plugin
+            descriptor to the matching Java type.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>160</duration>
+        <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
+          <status level="2">success</status>
+        </required-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-plugin:Neo4jProceduresMustBeRegistered">
+        <description>Types declaring Neo4j procedures must be registered.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>46</duration>
+        <required-concept id="neo4j:Procedure">
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="jqassistant-plugin-plugin:PluginRegistersProcedure">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <concept id="neo4j:UserFunction" abstract="false">
+        <description>Labels all types annotated with "@org.neo4j.procedure.UserFunction" with `Neo4j` and
+            `UserFunction`.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>45</duration>
+      </concept>
+      <concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction" abstract="false">
+        <description>Creates a `REGISTERS` relation between all function class elements of the jQAssistant plugin
+            descriptor to the matching Java type.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>157</duration>
+        <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
+          <status level="2">success</status>
+        </required-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-plugin:Neo4jUserFunctionsMustBeRegistered">
+        <description>Types declaring Neo4j user functions must be registered.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>48</duration>
+        <required-concept id="neo4j:UserFunction">
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-plugin:PluginDescriptorShouldProvideVersion">
+        <description>The jQAssistant XML Plugin descriptor ("/META-INF/jqassistant-plugin.xml") should provide a "version" attribute for its root element.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="3">minor</severity>
+        <duration>146</duration>
+        <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <duration>760</duration>
+    </group>
+    <group id="jqassistant-plugin-package:Default" date="2026-12-11T09:30:02">
+      <concept id="java:GeneratedLombokType" abstract="false">
+        <description>Labels types generated by Lombok as 'Generated' (requires 'lombok.addLombokGeneratedAnnotation=true' in 'lombok.config').</description>
+        <result>
+          <columns count="1" primary="GeneratedTypes">
+            <column>GeneratedTypes</column>
+          </columns>
+          <rows count="1">
+            <row key="0b3df7c729029808f3c503d87d19db9e5511731e7a0d862786aecc4edff47616">
+              <column name="GeneratedTypes">
+                <value>2</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>2</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>60</duration>
+      </concept>
+      <concept id="java:GeneratedType" abstract="false">
+        <description>Reports the count of types labeled with `Generated`, grouped by containing artifact.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>0</duration>
+        <providing-concept id="java:GeneratedLombokType">
+          <status level="2">success</status>
+        </providing-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-package:PackagesMustHaveGroupIdPrefix">
+        <description>All package names used in a Maven project must start with the groupId.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="2">major</severity>
+        <duration>118</duration>
+        <required-concept id="java:GeneratedType">
+          <status level="2">success</status>
+        </required-concept>
+      </constraint>
+      <duration>200</duration>
+    </group>
+    <duration>202</duration>
+  </group>
+</jqassistant-report>
