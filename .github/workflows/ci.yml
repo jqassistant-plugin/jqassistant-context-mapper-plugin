@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     uses: jqassistant/jqassistant-github-actions/.github/workflows/ci.yml@main
+    with:
+      use_graphviz: true
     secrets:
       ossrh_username: ${{ secrets.OSSRH_USERNAME }}
       ossrh_password: ${{ secrets.OSSRH_PASSWORD }}
